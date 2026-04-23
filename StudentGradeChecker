@@ -1,0 +1,15 @@
+StudentName = ["KSI", "Josh", "Zach", "Tobi"]
+print(StudentName)
+
+grades = ["A", "B", "C", "D", "E", "U"]
+print(grades)
+
+studentdic = {
+    "KSI": "25",
+    "Josh": "40",
+    "Zach": "62",
+    "Tobi": "78"
+}
+
+print(studentdic)
+
